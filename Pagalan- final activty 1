@@ -1,0 +1,61 @@
+# PART 1: Identify & Create
+
+# 1. Tuple of 5 favorite fruits
+fruits = ("apple", "banana", "mango", "grapes", "orange")
+
+# 2. List of 5 daily tasks
+tasks = ["wake up", "eat breakfast", "study", "exercise", "sleep"]
+
+# 3. Set of unique numbers
+numbers = [1, 2, 2, 3, 4, 4, 5]
+unique_numbers = set(numbers)
+
+# 4. Dictionary with personal information
+student = {
+    "name": "Cristel Ann Pagalan",
+    "age": 20,
+    "course": "BSIT-1O"
+}
+
+print("=== PART 1 OUTPUT ===")
+print("Fruits (Tuple):", fruits)
+print("Tasks (List):", tasks)
+print("Unique Numbers (Set):", unique_numbers)
+print("Student Info (Dictionary):", student)
+
+
+# PART 2: Manipulation Challenge
+
+print("\n=== PART 2 OUTPUT ===")
+
+# LIST TASKS
+tasks.append("do homework")      # Add a new task
+tasks.remove("exercise")         # Remove one task
+tasks.sort()                     # Sort the list
+
+print("\nUpdated Tasks:", tasks)
+
+
+# TUPLE TASK
+print("\nTuple Test:")
+try:
+    fruits[0] = "pineapple"   # This will cause an error
+except TypeError:
+    print("Error: Tuples are immutable (cannot be changed).")
+
+
+# SET TASKS
+unique_numbers.add(6)     # Add a number
+unique_numbers.remove(2)  # Remove a number
+
+print("\nUpdated Set:", unique_numbers)
+print("Duplicates were automatically removed when creating the set.")
+
+
+# DICTIONARY TASKS
+student["grade"] = 1.51   # Add new key
+student["age"] = 20       # Update age
+
+print("\nUpdated Student Info:", student)
+print("Keys:", student.keys())
+print("Values:", student.values())
